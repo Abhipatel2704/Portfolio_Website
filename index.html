@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050816" />
+  <meta name="description" content="Abhi Patel | Technical Business Consultant & Product Strategy Specialist" />
+  <title>Abhi Patel | Technical Business Consultant & Product Strategy Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-loader" id="loader">
+    <div class="loader-shell">
+      <div class="loader-mark">AB</div>
+      <p class="loader-copy">Crafting a premium digital presence</p>
+    </div>
+  </div>
+
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress"><span id="scrollProgress"></span></div>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="#home">Abhi Patel</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel" id="navPanel">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#case-studies" class="nav-link">Case Studies</a>
+        <!-- <a href="#contact" class="nav-link">Contact</a> -->
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-bg">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="orb orb-three"></span>
+        <div class="noise-layer"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal-block">
+          <p class="eyebrow">Technical Business Consultant | Business Development Executive | Product & Client Strategy Specialist</p>
+          <h1 class="hero-title text-reveal">Abhi Patel</h1>
+          <h2 class="hero-subtitle text-reveal-delay">Technical Business Consultant & Product Strategy Specialist</h2>
+          <p class="hero-description">I help businesses turn ideas into scalable digital products by combining technical expertise with business strategy.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary magnetic" href="#projects">View Projects</a>
+            <!-- <a class="btn btn-secondary magnetic" href="#contact">Let’s Connect</a> -->
+          </div>
+
+          <div class="hero-stats">
+            <article class="stat-card">
+              <span class="stat-value">7+</span>
+              <span class="stat-label">month Experience</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-value">8+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-value">4+</span>
+              <span class="stat-label">Technologies Mastered</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-block">
+          <div class="portrait-card tilt-card">
+            <div class="portrait-frame">
+              <div class="portrait-image">
+                <img src="images/myImage.png" alt="Abhi Patel portrait" class="portrait-photo" />
+                <div class="portrait-halo"></div>
+              </div>
+            </div>
+            <div class="portrait-meta">
+              <p class="portrait-label">Strategic Operator</p>
+              <h3>Business insight meets technical fluency</h3>
+              <p>Bridging delivery, requirements, and client communication with clarity and precision.</p>
+            </div>
+          </div>
+<!-- 
+          <div class="floating-note note-one tilt-card">
+            <span class="note-kicker">Consulting Edge</span>
+            <p>Accurate estimates, cleaner communication, faster execution.</p>
+          </div>
+          <div class="floating-note note-two tilt-card">
+            <span class="note-kicker">Product Thinking</span>
+            <p>Ideas translated into practical systems with measurable business value.</p>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">About</p>
+        <h2>From Code to Client Strategy</h2>
+      </div>
+
+      <div class="container about-grid">
+        <div class="about-copy reveal-up">
+          <p>I started my journey as a software developer, working on product-based systems and solving real-world bugs while building scalable features. Over time, I realized my strongest skill wasn’t just coding—it was understanding product vision, user requirements, and business goals.</p>
+          <p>I now focus on helping businesses shape better products, improve execution, and communicate efficiently with technical teams.</p>
+        </div>
+
+        <div class="pill-grid reveal-up">
+          <article class="pill-card">Requirement Analysis</article>
+          <article class="pill-card">Product Strategy</article>
+          <article class="pill-card">Client Communication</article>
+          <article class="pill-card">Project Estimation</article>
+          <article class="pill-card">Market Understanding</article>
+          <article class="pill-card">Technical Consulting</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Experience</p>
+        <h2>Timeline of Growth</h2>
+      </div>
+
+      <div class="container timeline">
+        <div class="timeline-track"></div>
+        <article class="timeline-card reveal-left">
+          <div class="timeline-marker"></div>
+          <p class="timeline-company">Ray Secure Networking | Product Base</p>
+          <h3>Software Developer Intern</h3>
+          <span class="timeline-duration">2025 - Present</span>
+          <ul>
+            <li>Fixed production-level bugs</li>
+            <li>Developed new small-scale features</li>
+            <li>Worked in a product-based environment</li>
+            <li>Collaborated with senior developers</li>
+            <li>Improved product stability</li>
+            <li>First of all I started with the <span>"Golang developer role"</span> and they have requirement of the person who can also able to manage the bugs or fixes of old product that is old product but that product are already used in Dmart,kotak mahindra bank,IIT Madras or some other main clients so they shift me to v1 team <span>(it is core of our company)</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Technical Expertise</p>
+        <h2>Systems, Tools, and Strategy</h2>
+      </div>
+
+      <div class="container expertise-grid">
+        <article class="expertise-card tilt-card reveal-up">
+          <h3>Backend</h3>
+          <p>Go</p>
+          <p>Spring Boot</p>
+        </article>
+        <article class="expertise-card tilt-card reveal-up">
+          <h3>Frontend</h3>
+          <p>Next.js</p>
+          <p>Angular</p>
+        </article>
+        <article class="expertise-card tilt-card reveal-up">
+          <h3>Database</h3>
+          <p>PostgreSQL</p>
+          <p>MongoDB</p>
+        </article>
+        <article class="expertise-card tilt-card reveal-up">
+          <h3>Tools</h3>
+          <p>Docker</p>
+          <p>Git</p>
+          <p>REST APIs</p>
+        </article>
+        <article class="expertise-card tilt-card reveal-up">
+          <h3>Business Strategy</h3>
+          <p>System Design</p>
+          <p>Scalability Planning</p>
+          <p>API Architecture</p>
+          <p>Database Optimization</p>
+        </article>
+      </div>
+
+      <div class="container business-skills reveal-up">
+        <div class="section-header section-header-small">
+          <p class="section-kicker">Business Development Skills</p>
+          <h2>Commercial Awareness with Technical Depth</h2>
+        </div>
+        <div class="skill-grid">
+          <span>Lead Generation</span>
+          <span>Requirement Gathering</span>
+          <span>Product Pitching</span>
+          <span>Sales Communication</span>
+          <span>CRM Understanding</span>
+          <span>Client Retention</span>
+          <span>Market Research</span>
+          <span>Revenue Strategy</span>
+          <span>Negotiation</span>
+          <span>Client Discovery Calls</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="section projects" id="projects" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Weekend Builds</p>
+        <h2>Built Beyond Work</h2>
+      </div>
+
+      <div class="container project-grid">
+        <article class="project-card tilt-card reveal-up">
+          <div class="project-topline">
+            <span>Finance Tracker</span>
+            <span class="project-chip">Product Build</span>
+          </div>
+          <h3>Smart expense management for better financial planning.</h3>
+          <p>A smart expense management system that helps users track income, expenses, savings goals, and financial habits.</p>
+          <div class="project-block">
+            <h4>Features</h4>
+            <ul>
+              <li>expense tracking</li>
+              <li>category-wise analytics</li>
+              <li>savings goal management</li>
+              <li>reports dashboard</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <p><strong>Business Impact:</strong> Helps users improve financial planning.</p>
+            <p class="tech-line">Next.js + Spring Boot + PostgreSQL</p>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card reveal-up">
+          <div class="project-topline">
+            <span>Sales Management Platform</span>
+            <span class="project-chip">CRM Inspired</span>
+          </div>
+          <h3>A pipeline system for leads, follow-ups, and customer growth.</h3>
+          <p>A CRM-like platform inspired by Hyarc for managing leads, customer interactions, follow-ups, and sales pipeline.</p>
+          <div class="project-block">
+            <h4>Features</h4>
+            <ul>
+              <li>lead management</li>
+              <li>sales funnel</li>
+              <li>customer records</li>
+              <li>follow-up tracking</li>
+              <li>deal stages</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <p><strong>Business Impact:</strong> Improves sales efficiency and customer conversion.</p>
+            <p class="tech-line">Angular + Go + MongoDB</p>
+          </div>
+        </article>
+      </div>
+    </section> -->
+
+  <section class="section projects" id="projects" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Weekend Builds</p>
+        <h2>Built Beyond Work</h2>
+      </div>
+
+      <!-- <div class="container project-grid">
+        <article class="project-card tilt-card reveal-up" data-images="images/finance1.png,images/finance2.png">
+          <div class="project-topline">
+            <span>Finance Tracker</span>
+            <span class="project-chip">Product Build</span>
+          </div>
+          
+          <div class="project-image-wrapper">
+            <img src="images/finance1.png" alt="Finance Tracker Preview" class="project-featured-img" />
+            <div class="image-hint">Click image to view next</div>
+          </div>
+
+          <h3>Smart expense management for better financial planning.</h3>
+          <p>A smart expense management system that helps users track income, expenses, savings goals, and financial habits.</p>
+          <div class="project-block">
+            <h4>Features</h4>
+            <ul>
+              <li>expense tracking</li>
+              <li>category-wise analytics</li>
+              <li>savings goal management</li>
+              <li>reports dashboard</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <p><strong>Business Impact:</strong> Helps users improve financial planning.</p>
+            <p class="tech-line">Next.js + Spring Boot + PostgreSQL</p>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card reveal-up" data-images="images/sales1.png,images/sales2.png">
+          <div class="project-topline">
+            <span>Sales Management Platform</span>
+            <span class="project-chip">CRM Inspired</span>
+          </div>
+
+          <div class="project-image-wrapper">
+            <img src="images/sales1.png" alt="Sales Platform Preview" class="project-featured-img" />
+            <div class="image-hint">Click image to view next</div>
+          </div>
+
+          <h3>A pipeline system for leads, follow-ups, and customer growth.</h3>
+          <p>A CRM-like platform inspired by Hyarc for managing leads, customer interactions, follow-ups, and sales pipeline.</p>
+          <div class="project-block">
+            <h4>Features</h4>
+            <ul>
+              <li>lead management</li>
+              <li>sales funnel</li>
+              <li>customer records</li>
+              <li>follow-up tracking</li>
+              <li>deal stages</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <p><strong>Business Impact:</strong> Improves sales efficiency and customer conversion.</p>
+            <p class="tech-line">Angular + Go + MongoDB</p>
+          </div>
+        </article>
+      </div> -->
+      <div class="container project-grid">
+        <!-- PROJECT 1: FINANCE TRACKER -->
+        <article class="project-card tilt-card reveal-up" 
+                 data-title="Finance Tracker"
+                 data-screenshots="images/finance1.png,images/finance2.png,images/finance3.png,images/finance4.png,images/finance5.png,images/finance6.png">
+          <div class="project-topline">
+            <span>Finance Tracker | Monetra</span>
+            <span class="project-chip">Product Build</span>
+          </div>
+          
+          <!-- This wrapper now just holds your App Logo -->
+          <div class="project-image-wrapper project-modal-trigger">
+            <!-- Add your app logo icon/image here -->
+            <img src="images/finance1.png" alt="Finance Tracker Logo" class="project-logo-img" />
+            <div class="image-hint">View Screenshots</div>
+          </div>
+
+          <h3>Smart expense management for better financial planning.</h3>
+          <p>A smart expense management system that helps users track income, expenses, savings goals, and financial habits.</p>
+          <div class="project-footer">
+            <p class="tech-line">Flutter + Hive(mobile's personal Storage)</p>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: SALES MANAGEMENT PLATFORM -->
+        <article class="project-card tilt-card reveal-up" 
+                 data-title="Sales Management Platform"
+                 data-screenshots="images/sales1.png,images/sales2.png,images/sales3.png,images/sales4.png,images/sales5.png,images/sales6.png,images/sales7.png,images/sales8.png">
+          <div class="project-topline">
+            <span>Sales Management Platform | HyArc </span>
+            <span class="project-chip">CRM Inspired</span>
+          </div>
+
+          <!-- This wrapper now just holds your App Logo -->
+          <div class="project-image-wrapper project-modal-trigger">
+            <!-- Add your app logo icon/image here -->
+            <img src="images/sales1.png" alt="Sales Platform Logo" class="project-logo-img" />
+            <div class="image-hint">View Screenshots</div>
+          </div>
+
+          <h3>A pipeline system for leads, follow-ups, and customer growth.</h3>
+          <p>A CRM-like platform inspired by Hyarc for managing leads, customer interactions, follow-ups, and sales pipeline.</p>
+          <div class="project-footer">
+            <p class="tech-line">Flutter + firebase</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- NEW: GLOBAL POP-UP MODAL FRAMEWORK -->
+      <div class="project-screenshot-modal" id="projectModal" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-window">
+          <button class="modal-close-btn" aria-label="Close Pop-up">×</button>
+          <h3 class="modal-project-title">Project Title</h3>
+          
+          <div class="modal-gallery-container">
+            <button class="gallery-nav prev-btn">←</button>
+            <div class="modal-image-stage">
+              <img src="" alt="App View" id="modalActiveImg" />
+            </div>
+            <button class="gallery-nav next-btn">→</button>
+          </div>
+          
+          <div class="modal-dots-indicator" id="modalDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why" id="why" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Why Work With Me</p>
+        <h2>A premium bridge between business and engineering</h2>
+      </div>
+
+      <div class="container why-grid">
+        <article class="why-card tilt-card reveal-up">I understand what clients really need.</article>
+        <article class="why-card tilt-card reveal-up">I can estimate realistic timelines.</article>
+        <article class="why-card tilt-card reveal-up">I can identify product gaps.</article>
+        <article class="why-card tilt-card reveal-up">I reduce business-development communication issues.</article>
+        <article class="why-card tilt-card reveal-up">I align product vision with technical execution.</article>
+      </div>
+    </section>
+
+    <section class="section case-studies" id="case-studies" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Case Studies</p>
+        <h2>Practical outcomes, not just polished words</h2>
+      </div>
+
+      <div class="container case-grid">
+        <details class="case-card reveal-up">
+          <summary>
+            <span>How fixing recurring bugs improved product stability and user experience.</span>
+            <span class="case-toggle">Explore</span>
+          </summary>
+          <div class="case-content">
+            <p>I traced repeated production issues back to patterns in edge-case handling and missing validation. Fixing those root causes reduced support friction and made the experience more reliable for end users.</p>
+          </div>
+        </details>
+
+        <details class="case-card reveal-up">
+          <summary>
+            <span>How building personal finance products improved my understanding of user behavior.</span>
+            <span class="case-toggle">Explore</span>
+          </summary>
+          <div class="case-content">
+            <p>Designing finance flows exposed how users think about trust, clarity, and habit formation. That translated into stronger product decisions around onboarding, data visibility, and retention.</p>
+          </div>
+        </details>
+
+        <details class="case-card reveal-up">
+          <summary>
+            <span>How sales system development improved my business workflow understanding.</span>
+            <span class="case-toggle">Explore</span>
+          </summary>
+          <div class="case-content">
+            <p>Building a sales platform revealed how opportunity stages, reminders, and customer records affect conversion. It sharpened my ability to design tools that support practical commercial workflows.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  <section class="section tech-marquee-section" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Tech Stack</p>
+        <h2>Tools & Competencies in Motion</h2>
+      </div>
+
+      <div class="full-width-marquee reveal-up">
+        <div class="testimonial-track">
+          <article class="marquee-badge"><span>Backend:</span> Go, Spring Boot</article>
+          <article class="marquee-badge"><span>Frontend:</span> Next.js, Angular</article>
+          <article class="marquee-badge"><span>Database:</span> PostgreSQL, MongoDB</article>
+          <article class="marquee-badge"><span>Tools:</span> Docker, Git, REST APIs</article>
+          <article class="marquee-badge"><span>Strategy:</span> System Design, Scalability</article>
+          <article class="marquee-badge"><span>Architecture:</span> API & DB Optimization</article>
+          <article class="marquee-badge"><span>Application:</span> Flutter</article>
+
+          <article class="marquee-badge"><span>Backend:</span> Go, Spring Boot</article>
+          <article class="marquee-badge"><span>Frontend:</span> Next.js, Angular</article>
+          <article class="marquee-badge"><span>Database:</span> PostgreSQL, MongoDB</article>
+          <article class="marquee-badge"><span>Tools:</span> Docker, Git, REST APIs</article>
+          <article class="marquee-badge"><span>Strategy:</span> System Design, Scalability</article>
+          <article class="marquee-badge"><span>Architecture:</span> API & DB Optimization</article>
+          <article class="marquee-badge"><span>Application:</span> Flutter</article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="section testimonials" data-section>
+      <div class="container section-header reveal-block">
+        <p class="section-kicker">Testimonials</p>
+        <h2>Trusted communication, stronger execution</h2>
+      </div>
+
+      <div class="container testimonial-shell reveal-up">
+        <div class="testimonial-track">
+          <article class="testimonial-card">
+            <p>"Arjun understands both the business and technical side, which makes communication effortless."</p>
+            <span>Client 1</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"His ability to estimate project complexity is impressive."</p>
+            <span>Client 2</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"Great product thinking and execution understanding."</p>
+            <span>Client 3</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"Arjun understands both the business and technical side, which makes communication effortless."</p>
+            <span>Client 1</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"His ability to estimate project complexity is impressive."</p>
+            <span>Client 2</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"Great product thinking and execution understanding."</p>
+            <span>Client 3</span>
+          </article>
+        </div>
+      </div>
+    </section> -->
+
+        <!-- <section class="section contact" id="contact" data-section>
+        <div class="container section-header reveal-block">
+            <p class="section-kicker">Contact</p>
+            <h2>Let’s Build Something Valuable</h2>
+        </div>
+
+        <div class="container contact-grid">
+            <div class="contact-details reveal-up">
+            <p><strong>Email:</strong> <a href="mailto:arjunpatel@example.com">arjunpatel@example.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 9876543210</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/arjunpatel" target="_blank" rel="noreferrer">linkedin.com/in/arjunpatel</a></p>
+            <div class="hero-actions contact-actions">
+                <a class="btn btn-primary magnetic" href="mailto:arjunpatel@example.com">Book a Call</a>
+                <a class="btn btn-secondary magnetic" href="#" role="button">Download Resume</a>
+            </div>
+            </div>
+
+            <form class="contact-form reveal-up">
+            <div class="form-row">
+                <input type="text" name="name" placeholder="Name" />
+                <input type="email" name="email" placeholder="Email" />
+            </div>
+            <div class="form-row">
+                <input type="text" name="company" placeholder="Company" />
+            </div>
+            <div class="form-row">
+                <textarea name="message" rows="5" placeholder="Message"></textarea>
+            </div>
+            <button class="btn btn-primary magnetic" type="submit">Send Inquiry</button>
+            </form>
+        </div>
+        </section>
+    </main> -->
+
+
+    <footer class="site-footer-brand">
+    <div class="footer-watermark">ABHI</div>
+  </footer>
+
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.16/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
